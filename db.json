@@ -1,0 +1,662 @@
+{
+  "students": [
+    {
+      "id": "stud_1786080913748",
+      "email": "admin@careercompass.ai",
+      "fullName": "rururr",
+      "mbaYear": "2026",
+      "specialization": "Finance",
+      "preferredCareer": "Finance",
+      "cgpa": "",
+      "createdAt": "2026-08-07T05:35:13.748Z"
+    },
+    {
+      "id": "stud_1786081571966",
+      "email": "sasidhar2522@gmail.com",
+      "fullName": "sai sasidhar",
+      "mbaYear": "2026",
+      "specialization": "Business Analytics",
+      "preferredCareer": "Business Analytics",
+      "cgpa": "8.5",
+      "createdAt": "2026-08-07T05:46:11.967Z"
+    },
+    {
+      "id": "stud_1787071800775",
+      "email": "vikramk2532005@gmail.com",
+      "fullName": "vikram ",
+      "mbaYear": "2026",
+      "specialization": "HR",
+      "preferredCareer": "HR",
+      "cgpa": "8.4",
+      "createdAt": "2026-08-18T16:50:00.775Z"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ass_1786081820810",
+      "studentId": "stud_1786081571966",
+      "status": "completed",
+      "personalInfo": {
+        "fullName": "sai sasidhar",
+        "email": "sasidhar2522@gmail.com",
+        "mbaYear": "2026",
+        "specialization": "Business Analytics",
+        "cgpa": "8.5",
+        "preferredCareer": "Business Analytics"
+      },
+      "experience": {
+        "internshipCount": "1",
+        "internshipDetails": "Business Analyst intern at NeuSpaarx technologies hyderabad",
+        "workExperience": "3 months at neuspaarx technologies",
+        "liveProjects": "HRMS application",
+        "certificationsCount": "4",
+        "certificationNames": "AI product management",
+        "workshops": "AWS ",
+        "leadershipRoles": "event management",
+        "competitions": ""
+      },
+      "techSkills": {
+        "Excel": 3,
+        "Power BI": 2,
+        "Tableau": 1,
+        "SQL": 4,
+        "Python": 4,
+        "SAP": 1,
+        "Oracle": 2,
+        "Salesforce": 1,
+        "Microsoft Office": 3
+      },
+      "aiSkills": {
+        "ChatGPT": 5,
+        "Copilot": 4,
+        "Gemini": 5,
+        "Claude": 4,
+        "Prompt Engineering": 5,
+        "AI Research": 4,
+        "AI Data Analysis": 4,
+        "AI Report Writing": 4,
+        "AI Presentation": 5
+      },
+      "profSkills": {
+        "Communication": 4,
+        "Leadership": 4,
+        "Teamwork": 4,
+        "Critical Thinking": 4,
+        "Problem Solving": 4,
+        "Decision Making": 4,
+        "Adaptability": 5,
+        "Emotional Intelligence": 5,
+        "Creativity": 4,
+        "Negotiation": 4,
+        "Time Management": 5,
+        "Professionalism": 5
+      },
+      "domainSkills": {
+        "ba_1": 4,
+        "ba_2": 2,
+        "ba_3": 4,
+        "ba_4": 4,
+        "ba_5": 4,
+        "ba_6": 4,
+        "ba_7": 2
+      },
+      "createdAt": "2026-08-07T05:50:20.817Z",
+      "result": {
+        "careerReadinessScore": 81,
+        "careerMatchPercent": 85,
+        "topCareers": [
+          "Business Analytics",
+          "HR",
+          "Marketing"
+        ],
+        "strengths": [
+          "SQL",
+          "Python",
+          "ChatGPT",
+          "Copilot",
+          "Gemini"
+        ],
+        "weaknesses": [
+          "Power BI",
+          "Tableau",
+          "SAP",
+          "Oracle",
+          "Salesforce"
+        ],
+        "skillGaps": [
+          "Power BI",
+          "Tableau"
+        ],
+        "areasForImprovement": [
+          "Power BI capability development",
+          "Tableau capability development"
+        ],
+        "techScore": 47,
+        "aiScore": 89,
+        "profScore": 87,
+        "domainScore": 69,
+        "roadmap": {
+          "day30": [
+            "Master SQL Joins, Window Functions, and subqueries on HackerRank/LeetCode.",
+            "Build 3 interactive dashboards on Power BI or Tableau using public datasets."
+          ],
+          "day60": [
+            "Learn basic Python scripting for pandas, numpy, and descriptive statistics.",
+            "Complete certifications in Google Data Analytics or Microsoft PL-300."
+          ],
+          "day90": [
+            "Create a comprehensive end-to-end analytics project on GitHub.",
+            "Learn A/B testing modeling and conversion rate optimization metrics."
+          ]
+        },
+        "actionPlan30_60_90": "### 30-Day Focus: Foundations & Technical Mastery\n- Master SQL Joins, Window Functions, and subqueries on HackerRank/LeetCode.\n- Build 3 interactive dashboards on Power BI or Tableau using public datasets.\n\n### 60-Day Focus: Certifications & Hands-on Projects\n- Learn basic Python scripting for pandas, numpy, and descriptive statistics.\n- Complete certifications in Google Data Analytics or Microsoft PL-300.\n\n### 90-Day Focus: Networking, Case prep & Interview Readiness\n- Create a comprehensive end-to-end analytics project on GitHub.\n- Learn A/B testing modeling and conversion rate optimization metrics.",
+        "mentorSummary": "Dear sai sasidhar, based on your MBA background in Business Analytics and assessment answers, you show a strong readiness index of 81%. Your profile indicates exceptional strengths in SQL, Python, ChatGPT. \n\nTo land a premium placement in Business Analytics, you should immediately target your identified gaps in Power BI and Tableau. Focus on completing relevant projects and credentials over the next 60 days. With consistent execution of the 30/60/90-day roadmap, you will stand out to elite recruiters."
+      },
+      "completedAt": "2026-08-07T05:50:20.891Z"
+    },
+    {
+      "id": "ass_1787071943546",
+      "studentId": "stud_1787071800775",
+      "status": "completed",
+      "personalInfo": {
+        "fullName": "vikram ",
+        "email": "vikramk2532005@gmail.com",
+        "mbaYear": "2026",
+        "specialization": "HR",
+        "cgpa": "8.4",
+        "preferredCareer": "HR"
+      },
+      "experience": {
+        "internshipCount": "3",
+        "internshipDetails": "hr operation in titan  for 3 months ",
+        "workExperience": "no",
+        "liveProjects": "HRMS application",
+        "certificationsCount": "3",
+        "certificationNames": "AI product management",
+        "workshops": "AWS ",
+        "leadershipRoles": "event management",
+        "competitions": ""
+      },
+      "techSkills": {
+        "Excel": 4,
+        "Power BI": 3,
+        "Tableau": 4,
+        "SQL": 3,
+        "Python": 5,
+        "SAP": 3,
+        "Oracle": 5,
+        "Salesforce": 4,
+        "Microsoft Office": 5
+      },
+      "aiSkills": {
+        "ChatGPT": 3,
+        "Copilot": 3,
+        "Gemini": 3,
+        "Claude": 2,
+        "Prompt Engineering": 4,
+        "AI Research": 3,
+        "AI Data Analysis": 3,
+        "AI Report Writing": 3,
+        "AI Presentation": 4
+      },
+      "profSkills": {
+        "Communication": 5,
+        "Leadership": 3,
+        "Teamwork": 5,
+        "Critical Thinking": 3,
+        "Problem Solving": 5,
+        "Decision Making": 3,
+        "Adaptability": 3,
+        "Emotional Intelligence": 5,
+        "Creativity": 3,
+        "Negotiation": 3,
+        "Time Management": 5,
+        "Professionalism": 3
+      },
+      "domainSkills": {
+        "hr_1": 4,
+        "hr_2": 4,
+        "hr_3": 4,
+        "hr_4": 5,
+        "hr_5": 4,
+        "hr_6": 4,
+        "hr_7": 4
+      },
+      "createdAt": "2026-08-18T16:52:23.546Z",
+      "result": {
+        "careerReadinessScore": 84,
+        "careerMatchPercent": 99,
+        "topCareers": [
+          "HR",
+          "Operations",
+          "Supply Chain"
+        ],
+        "strengths": [
+          "Excel",
+          "Tableau",
+          "Python",
+          "Oracle",
+          "Salesforce"
+        ],
+        "weaknesses": [
+          "Claude"
+        ],
+        "skillGaps": [
+          "Leadership"
+        ],
+        "areasForImprovement": [
+          "Leadership capability development"
+        ],
+        "techScore": 80,
+        "aiScore": 62,
+        "profScore": 77,
+        "domainScore": 83,
+        "roadmap": {
+          "day30": [
+            "Study strategic talent acquisition frameworks and labor compliance codes.",
+            "Familiarize yourself with HRIS tools (Workday, BambooHR) and metrics."
+          ],
+          "day60": [
+            "Earn an introductory SHRM or HRCI credential to validate core expertise.",
+            "Learn how to design employee engagement surveys and organizational structures."
+          ],
+          "day90": [
+            "Design a mockup training workshop module and compensation audit spreadsheet.",
+            "Practice behavioral event interview (BEI) styling and mock negotiations."
+          ]
+        },
+        "actionPlan30_60_90": "### 30-Day Focus: Foundations & Technical Mastery\n- Study strategic talent acquisition frameworks and labor compliance codes.\n- Familiarize yourself with HRIS tools (Workday, BambooHR) and metrics.\n\n### 60-Day Focus: Certifications & Hands-on Projects\n- Earn an introductory SHRM or HRCI credential to validate core expertise.\n- Learn how to design employee engagement surveys and organizational structures.\n\n### 90-Day Focus: Networking, Case prep & Interview Readiness\n- Design a mockup training workshop module and compensation audit spreadsheet.\n- Practice behavioral event interview (BEI) styling and mock negotiations.",
+        "mentorSummary": "Dear vikram , based on your MBA background in HR and assessment answers, you show a strong readiness index of 84%. Your profile indicates exceptional strengths in Excel, Tableau, Python. \n\nTo land a premium placement in HR, you should immediately target your identified gaps in Leadership. Focus on completing relevant projects and credentials over the next 60 days. With consistent execution of the 30/60/90-day roadmap, you will stand out to elite recruiters."
+      },
+      "completedAt": "2026-08-18T16:52:23.555Z"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act_1787071963196_clhw1",
+      "studentId": "stud_1787071800775",
+      "studentName": "vikram ",
+      "action": "logout",
+      "timestamp": "2026-08-18T16:52:43.196Z"
+    },
+    {
+      "id": "act_1787071962862_v1v6c",
+      "studentId": "stud_1787071800775",
+      "studentName": "vikram ",
+      "action": "login",
+      "timestamp": "2026-08-18T16:52:42.862Z"
+    },
+    {
+      "id": "act_1787071943569_ol564",
+      "studentId": "stud_1787071800775",
+      "studentName": "vikram ",
+      "action": "report_generated",
+      "timestamp": "2026-08-18T16:52:23.569Z"
+    },
+    {
+      "id": "act_1787071943563_1mqj0",
+      "studentId": "stud_1787071800775",
+      "studentName": "vikram ",
+      "action": "assessment_completed",
+      "timestamp": "2026-08-18T16:52:23.563Z"
+    },
+    {
+      "id": "act_1787071800798_8ynum",
+      "studentId": "stud_1787071800775",
+      "studentName": "vikram ",
+      "action": "login",
+      "timestamp": "2026-08-18T16:50:00.799Z"
+    },
+    {
+      "id": "act_1787071800782_g6g51",
+      "studentId": "stud_1787071800775",
+      "studentName": "vikram ",
+      "action": "registration",
+      "timestamp": "2026-08-18T16:50:00.782Z"
+    },
+    {
+      "id": "act_1786081820920_3ctun",
+      "studentId": "stud_1786081571966",
+      "studentName": "sai sasidhar",
+      "action": "report_generated",
+      "timestamp": "2026-08-07T05:50:20.920Z"
+    },
+    {
+      "id": "act_1786081820904_qcbjv",
+      "studentId": "stud_1786081571966",
+      "studentName": "sai sasidhar",
+      "action": "assessment_completed",
+      "timestamp": "2026-08-07T05:50:20.905Z"
+    },
+    {
+      "id": "act_1786081571989_m1mpm",
+      "studentId": "stud_1786081571966",
+      "studentName": "sai sasidhar",
+      "action": "login",
+      "timestamp": "2026-08-07T05:46:11.989Z"
+    },
+    {
+      "id": "act_1786081571976_ct46i",
+      "studentId": "stud_1786081571966",
+      "studentName": "sai sasidhar",
+      "action": "registration",
+      "timestamp": "2026-08-07T05:46:11.976Z"
+    },
+    {
+      "id": "act_1786081447612_fufvk",
+      "studentId": "admin",
+      "studentName": "Administrator",
+      "action": "logout",
+      "timestamp": "2026-08-07T05:44:07.613Z"
+    },
+    {
+      "id": "act_1786080913764_uh582",
+      "studentId": "stud_1786080913748",
+      "studentName": "rururr",
+      "action": "login",
+      "timestamp": "2026-08-07T05:35:13.764Z"
+    },
+    {
+      "id": "act_1786080913754_epfnu",
+      "studentId": "stud_1786080913748",
+      "studentName": "rururr",
+      "action": "registration",
+      "timestamp": "2026-08-07T05:35:13.754Z"
+    },
+    {
+      "id": "act_1786080855274_9qi8o",
+      "studentId": "admin",
+      "studentName": "Administrator",
+      "action": "logout",
+      "timestamp": "2026-08-07T05:34:15.274Z"
+    },
+    {
+      "id": "act_1786038008217_8ewby",
+      "studentId": "stud_1786038008202",
+      "studentName": "Shah",
+      "action": "registration",
+      "timestamp": "2026-08-06T17:40:08.217Z"
+    },
+    {
+      "id": "act_1786038008066_voxn9",
+      "studentId": "stud_1786038008054",
+      "studentName": "Verma",
+      "action": "registration",
+      "timestamp": "2026-08-06T17:40:08.067Z"
+    }
+  ],
+  "settings": {
+    "scoringWeights": {
+      "academic": 15,
+      "experience": 25,
+      "skills": 35,
+      "domain": 25
+    },
+    "careerRoles": [
+      {
+        "name": "HR",
+        "description": "Human Resource Management and Organizational Development",
+        "requiredSkills": [
+          "Communication",
+          "Leadership",
+          "Emotional Intelligence"
+        ]
+      },
+      {
+        "name": "Finance",
+        "description": "Financial Analysis, Corporate Finance and Valuations",
+        "requiredSkills": [
+          "Excel",
+          "SQL",
+          "Critical Thinking"
+        ]
+      },
+      {
+        "name": "Marketing",
+        "description": "Digital Marketing, Brand Management, and Consumer Analytics",
+        "requiredSkills": [
+          "Communication",
+          "Creativity",
+          "Adaptability"
+        ]
+      },
+      {
+        "name": "Operations",
+        "description": "Process Optimization, Lean Quality Management, and Operations Strategy",
+        "requiredSkills": [
+          "Problem Solving",
+          "Decision Making",
+          "Excel"
+        ]
+      },
+      {
+        "name": "Business Analytics",
+        "description": "Data Analysis, SQL Reporting, and Business Intelligence modeling",
+        "requiredSkills": [
+          "SQL",
+          "Power BI",
+          "Python",
+          "Critical Thinking"
+        ]
+      },
+      {
+        "name": "Supply Chain",
+        "description": "Logistics Planning, Sourcing strategy, and Vendor management",
+        "requiredSkills": [
+          "Negotiation",
+          "Problem Solving",
+          "Time Management"
+        ]
+      },
+      {
+        "name": "Consulting",
+        "description": "Strategy formulation, Management consulting, and Problem-solving audits",
+        "requiredSkills": [
+          "Problem Solving",
+          "Critical Thinking",
+          "Communication"
+        ]
+      },
+      {
+        "name": "Product Management",
+        "description": "Product Lifecycle, Tech Product Roadmap, and Stakeholder leadership",
+        "requiredSkills": [
+          "Leadership",
+          "Adaptability",
+          "Teamwork"
+        ]
+      },
+      {
+        "name": "Entrepreneurship",
+        "description": "Business Venture Creation, Startup leadership, and Scaling models",
+        "requiredSkills": [
+          "Creativity",
+          "Decision Making",
+          "Negotiation"
+        ]
+      }
+    ],
+    "questions": {
+      "HR": [
+        {
+          "id": "hr_1",
+          "text": "How competent are you in Talent Acquisition and strategic Recruitment planning?"
+        },
+        {
+          "id": "hr_2",
+          "text": "Rate your understanding of Employee Relations and conflict resolution methodologies."
+        },
+        {
+          "id": "hr_3",
+          "text": "How proficient are you in designing compensation structures and benefit programs?"
+        },
+        {
+          "id": "hr_4",
+          "text": "Rate your knowledge of employment laws, labor codes, and compliance standards."
+        },
+        {
+          "id": "hr_5",
+          "text": "How familiar are you with HR Information Systems (HRIS) and HR analytics tools?"
+        },
+        {
+          "id": "hr_6",
+          "text": "Rate your ability to design employee training and organizational development workshops."
+        },
+        {
+          "id": "hr_7",
+          "text": "Rate your competency in designing and executing Performance Management Systems."
+        }
+      ],
+      "Finance": [
+        {
+          "id": "fin_1",
+          "text": "Rate your capacity to read, analyze, and interpret financial statements (Balance Sheet, P&L, Cash Flow)."
+        },
+        {
+          "id": "fin_2",
+          "text": "How well do you understand corporate finance foundations, capital budgeting, and NPV/IRR computations?"
+        },
+        {
+          "id": "fin_3",
+          "text": "Rate your knowledge of asset valuations, security analysis, and portfolio optimization."
+        },
+        {
+          "id": "fin_4",
+          "text": "How confident are you in building financial forecasting models using Excel?"
+        },
+        {
+          "id": "fin_5",
+          "text": "Rate your understanding of Mergers & Acquisitions (M&A) processes, due diligence, and capital structuring."
+        },
+        {
+          "id": "fin_6",
+          "text": "Rate your knowledge of corporate risk mitigation, financial derivatives, and hedging strategies."
+        },
+        {
+          "id": "fin_7",
+          "text": "How well do you understand taxation planning, audit requirements, and corporate governance compliance?"
+        }
+      ],
+      "Marketing": [
+        {
+          "id": "mkt_1",
+          "text": "How skilled are you in conducting primary/secondary market research and modeling consumer behavior?"
+        },
+        {
+          "id": "mkt_2",
+          "text": "Rate your capacity to develop brand positioning, brand equity trackers, and core messaging portfolios."
+        },
+        {
+          "id": "mkt_3",
+          "text": "How proficient are you in digital marketing optimization (Google Ads, SEO, content funnels, CRM metrics)?"
+        },
+        {
+          "id": "mkt_4",
+          "text": "Rate your understanding of pricing strategy modeling (elasticity, value-based pricing, bundling)."
+        },
+        {
+          "id": "mkt_5",
+          "text": "Rate your ability to design Integrated Marketing Communications (IMC) across offline and online channels."
+        },
+        {
+          "id": "mkt_6",
+          "text": "How well do you understand B2B/B2C sales management pipelines and distribution channel layouts?"
+        },
+        {
+          "id": "mkt_7",
+          "text": "Rate your competency in planning product development life cycles, marketing launch checklists, and GTM plans."
+        }
+      ],
+      "Operations": [
+        {
+          "id": "ops_1",
+          "text": "Rate your understanding of process layout designs, capacity utilization calculations, and bottleneck mitigation."
+        },
+        {
+          "id": "ops_2",
+          "text": "How familiar are you with quality management standards (Six Sigma, Lean production, Kaizen, SPC)?"
+        },
+        {
+          "id": "ops_3",
+          "text": "Rate your proficiency in managing projects using Agile, Gantt chart systems, and project software."
+        },
+        {
+          "id": "ops_4",
+          "text": "Rate your understanding of operations facility planning, plant locations, and line-balancing theory."
+        },
+        {
+          "id": "ops_5",
+          "text": "How comfortable are you with queue modeling, service operations blueprints, and ticketing optimization?"
+        },
+        {
+          "id": "ops_6",
+          "text": "Rate your ability to construct operations strategies that align with company expansion and tech integration."
+        },
+        {
+          "id": "ops_7",
+          "text": "How confident are you in managing inventory models (EOQ, safety stock, lead times)?"
+        }
+      ],
+      "Business Analytics": [
+        {
+          "id": "ba_1",
+          "text": "Rate your query building capability in SQL for joining tables, grouping aggregates, and data cleansing."
+        },
+        {
+          "id": "ba_2",
+          "text": "How proficient are you in crafting dashboards and modeling data in Power BI or Tableau?"
+        },
+        {
+          "id": "ba_3",
+          "text": "Rate your skills in predictive modeling, statistical testing (t-tests, ANOVA), and regression analysis."
+        },
+        {
+          "id": "ba_4",
+          "text": "Rate your familiarity with scripting in Python or R for data engineering and data wrangling."
+        },
+        {
+          "id": "ba_5",
+          "text": "How effective are you in translating complex analytical outputs into executive-friendly business strategies?"
+        },
+        {
+          "id": "ba_6",
+          "text": "Rate your understanding of data warehousing concepts, schema setups (Star/Snowflake), and ETL pipelines."
+        },
+        {
+          "id": "ba_7",
+          "text": "How comfortable are you in designing A/B testing methodologies and analyzing user conversion funnels?"
+        }
+      ],
+      "Supply Chain": [
+        {
+          "id": "sc_1",
+          "text": "Rate your understanding of logistics operations, multi-modal transport routing, and freight management."
+        },
+        {
+          "id": "sc_2",
+          "text": "How proficient are you in utilizing demand forecasting mathematical models and supply planning matrices?"
+        },
+        {
+          "id": "sc_3",
+          "text": "Rate your competency in strategic procurement, supplier selection matrix designs, and negotiations."
+        },
+        {
+          "id": "sc_4",
+          "text": "Rate your knowledge of import/export compliance, customs, tariff structures, and global freight risks."
+        },
+        {
+          "id": "sc_5",
+          "text": "Rate your capacity to model and audit Total Cost to Serve (TCTS) metrics across warehousing channels."
+        },
+        {
+          "id": "sc_6",
+          "text": "How familiar are you with Warehouse Management Systems (WMS) design, layout optimization, and sorting automations?"
+        },
+        {
+          "id": "sc_7",
+          "text": "Rate your understanding of supply chain network optimization models, supply chain resilience, and disaster recovery."
+        }
+      ]
+    }
+  }
+}
