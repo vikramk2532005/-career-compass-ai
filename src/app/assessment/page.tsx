@@ -170,6 +170,37 @@ export default function AssessmentFlow() {
 
       setTimeout(() => {
         if (res.ok) {
+          // Client-side local storage backup for serverless environments
+          try {
+            const completedAssessment = {
+              id: data.id,
+              studentId: session?.id || 'guest',
+              status: 'completed',
+              personalInfo,
+              experience,
+              techSkills,
+              aiSkills,
+              profSkills,
+              domainSkills,
+              result: data.result,
+              createdAt: new Date().toISOString(),
+              completedAt: new Date().toISOString()
+            };
+            localStorage.setItem(`assessment_${data.id}`, JSON.stringify(completedAssessment));
+            
+            // Also save to local assessment list
+            const localListStr = localStorage.getItem('cc_local_assessments');
+            const localList = localListStr ? JSON.parse(localListStr) : [];
+            
+            // Avoid duplicates
+            if (!localList.some((item: any) => item.id === data.id)) {
+              localList.unshift(completedAssessment);
+              localStorage.setItem('cc_local_assessments', JSON.stringify(localList));
+            }
+          } catch (e) {
+            console.error('Failed to save assessment to localStorage:', e);
+          }
+
           router.push(`/assessment/result/${data.id}`);
         } else {
           alert(data.error || 'Failed to submit assessment.');

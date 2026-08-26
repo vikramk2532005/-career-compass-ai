@@ -50,7 +50,29 @@ export default function Dashboard() {
 
         const assRes = await fetch(`/api/db/assessments?studentId=${sessionData.session.id}`);
         const assData = await assRes.json();
-        setAssessments(assData.assessments || []);
+        const serverAssessments = assData.assessments || [];
+
+        let localAssessments: Assessment[] = [];
+        try {
+          const localStr = localStorage.getItem('cc_local_assessments');
+          if (localStr) {
+            localAssessments = JSON.parse(localStr);
+          }
+        } catch (e) {
+          console.error('Failed to load local assessments:', e);
+        }
+
+        // Merge assessments prioritizing server records
+        const mergedAssessments = [...serverAssessments];
+        localAssessments.forEach(localItem => {
+          if (!mergedAssessments.some(serverItem => serverItem.id === localItem.id)) {
+            mergedAssessments.push(localItem);
+          }
+        });
+
+        // Sort by date descending
+        mergedAssessments.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
+        setAssessments(mergedAssessments);
       } catch (err) {
         console.error('Failed to load dashboard data:', err);
       } finally {
@@ -67,8 +89,17 @@ export default function Dashboard() {
       // In a real browser view, we generate client-side PDF using jsPDF.
       // We will load the result details and draw a beautiful certificate & report structure
       const res = await fetch(`/api/db/assessments?id=${assId}`);
-      const data = await res.json();
-      const assessment = data.assessment;
+      let assessment = null;
+      if (res.ok) {
+        const data = await res.json();
+        assessment = data.assessment;
+      } else {
+        // Fallback to localStorage
+        const localAss = localStorage.getItem(`assessment_${assId}`);
+        if (localAss) {
+          assessment = JSON.parse(localAss);
+        }
+      }
 
       if (!assessment || !assessment.result) return;
 

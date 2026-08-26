@@ -1,6 +1,8 @@
 import { NextResponse } from 'next/server';
 import { readDB, logActivity } from '@/lib/db';
 import { isAdminEmail, setSession, UserSession } from '@/lib/auth';
+import fs from 'fs';
+import path from 'path';
 
 export async function POST(request: Request) {
   try {
@@ -14,7 +16,24 @@ export async function POST(request: Request) {
 
     // Check if Admin Login
     if (isAdminEmail(lowerEmail)) {
-      const adminPass = process.env.ADMIN_PASSWORD || 'AdminPass123!';
+      let adminPass = 'AdminPass123!';
+      try {
+        const adminConfigPath = path.join(process.cwd(), 'admin.json');
+        if (fs.existsSync(adminConfigPath)) {
+          const config = JSON.parse(fs.readFileSync(adminConfigPath, 'utf-8'));
+          if (config.password) {
+            adminPass = config.password;
+          }
+        }
+      } catch (err) {
+        console.error('Failed to read admin.json:', err);
+      }
+
+      // Also support env var fallback
+      if (process.env.ADMIN_PASSWORD) {
+        adminPass = process.env.ADMIN_PASSWORD;
+      }
+
       if (password === adminPass) {
         const session: UserSession = {
           id: 'admin',

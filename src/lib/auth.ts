@@ -1,5 +1,7 @@
 import { cookies } from 'next/headers';
 import { readDB, writeDB, Student, logActivity } from './db';
+import fs from 'fs';
+import path from 'path';
 
 const SESSION_COOKIE_NAME = 'cc_session';
 
@@ -15,7 +17,24 @@ export interface UserSession {
  * Check if the email matches the configured admin email
  */
 export function isAdminEmail(email: string): boolean {
-  const adminEmail = process.env.ADMIN_EMAIL || 'admin@careercompass.ai';
+  let adminEmail = 'admin@careercompass.ai';
+  try {
+    const adminConfigPath = path.join(process.cwd(), 'admin.json');
+    if (fs.existsSync(adminConfigPath)) {
+      const config = JSON.parse(fs.readFileSync(adminConfigPath, 'utf-8'));
+      if (config.email) {
+        adminEmail = config.email;
+      }
+    }
+  } catch (err) {
+    console.error('Failed to read admin.json:', err);
+  }
+
+  // Also support env var fallback
+  if (process.env.ADMIN_EMAIL) {
+    adminEmail = process.env.ADMIN_EMAIL;
+  }
+
   return email.toLowerCase() === adminEmail.toLowerCase();
 }
 

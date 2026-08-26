@@ -1,8 +1,28 @@
 import fs from 'fs';
 import path from 'path';
+import os from 'os';
 
-// Define DB file path
-const DB_FILE = path.join(process.cwd(), 'db.json');
+// Define DB file path dynamically to support serverless read-only filesystems
+const DEFAULT_DB_PATH = path.join(process.cwd(), 'db.json');
+const TEMP_DB_PATH = path.join(os.tmpdir(), 'career-compass-db.json');
+let DB_FILE = DEFAULT_DB_PATH;
+
+try {
+  // Test if root directory is writable
+  const testFile = path.join(process.cwd(), 'db-test.json');
+  fs.writeFileSync(testFile, '{}');
+  fs.unlinkSync(testFile);
+} catch (e) {
+  // If read-only (like Netlify/Vercel), copy default db.json to a writable temp path
+  DB_FILE = TEMP_DB_PATH;
+  try {
+    if (!fs.existsSync(TEMP_DB_PATH) && fs.existsSync(DEFAULT_DB_PATH)) {
+      fs.copyFileSync(DEFAULT_DB_PATH, TEMP_DB_PATH);
+    }
+  } catch (err) {
+    console.error('Failed to copy db.json to temp directory:', err);
+  }
+}
 
 // Interface structures
 export interface Student {

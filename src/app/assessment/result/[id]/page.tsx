@@ -54,15 +54,27 @@ export default function AssessmentResultPage() {
       if (!id) return;
       try {
         const res = await fetch(`/api/db/assessments?id=${id}`);
-        if (!res.ok) {
-          router.push('/dashboard');
-          return;
+        if (res.ok) {
+          const data = await res.json();
+          setAssessment(data.assessment);
+        } else {
+          // Fallback to localStorage for serverless deployments
+          const localAss = localStorage.getItem(`assessment_${id}`);
+          if (localAss) {
+            setAssessment(JSON.parse(localAss));
+          } else {
+            router.push('/dashboard');
+            return;
+          }
         }
-        const data = await res.json();
-        setAssessment(data.assessment);
       } catch (err) {
         console.error('Error fetching assessment result:', err);
-        router.push('/dashboard');
+        const localAss = localStorage.getItem(`assessment_${id}`);
+        if (localAss) {
+          setAssessment(JSON.parse(localAss));
+        } else {
+          router.push('/dashboard');
+        }
       } finally {
         setLoading(false);
       }
